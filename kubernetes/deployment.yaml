@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: telecom-pipeline
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: telecom-pipeline
+
+  template:
+    metadata:
+      labels:
+        app: telecom-pipeline
+
+    spec:
+      containers:
+        - name: telecom-pipeline
+          image: telecom-pipeline:1.0
+          imagePullPolicy: Never
