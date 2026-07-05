@@ -8,11 +8,10 @@ resource "google_storage_bucket" "telecom_bucket" {
   location = "ASIA-SOUTH1"
 }
 
-resource "google_storage_dataset" "telecom_dataset" {
+resource "google_bigquery_dataset" "telecom_dataset" {
   dataset_id = "telecom_dw"
-  location = "asia-south1"
+  location   = "asia-south1"
 }
-
 
 
 
